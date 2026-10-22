@@ -171,25 +171,80 @@ main {
             background-size: 100%;
             background-position: center;
         }
-        .one{
-            top:361.86px;
-            left:135.52px;
+        .targets{
+            position: absolute;
+            background-repeat: no-repeat;
+            background-size: 100%;
+            background-position: center;
         }
+        .one{
+            top: 361.86px;
+            left: 135.52px;
+            anchor-name:--eagles;
+        }
+
+        .eagles1{
+            width: 50px;
+            height: 22px;
+            position-anchor: --eagles;
+            top: calc(anchor(bottom) + 8px);
+            left: calc(anchor(left) - 10px);
+        }
+        .eagles2 {
+            width: 44px;
+            height: 44px;
+            position-anchor: --eagles;
+            left: calc(anchor(left) - 44px);
+            top: calc(anchor(top) + 5px);
+        }
+
         .two {
             top: 378.85px;
             left: 251.52px;
+            anchor-name:--alligators;
+        }
+        .alligators {
+            width: 75px;
+            height: 20px;
+            position-anchor: --alligators;
+            top: calc(anchor(bottom) + 5px);
+            left: calc(anchor(left) - 7px);
         }
         .three {
-            top:462.71px;
-            left:541.46px;
+            top: 462.71px;
+            left: 541.46px;
+            anchor-name:--gorillas;
+        }
+        .gorillas{
+            width: 50px;
+            height: 40px;
+            position-anchor: --gorillas;
+            top: calc(anchor(bottom) + 5px);
+            left: calc(anchor(left) + 1px);
         }
         .four {
-            top:380.71px;
-            left:848.46px;
+            top: 380.71px;
+            left: 848.46px;
+            anchor-name:--pandas1;
+        }
+        .pandas2 {
+            width: 46px;
+            height: 42px;
+            position-anchor: --pandas1;
+            top: calc(anchor(top) + 12px);
+            left: calc(anchor(left) - 39px);
         }
         .five {
-            top:333.84px;
-            left:853.79px;
+            top: 333.84px;
+            left: 853.79px;
+            anchor-name:--pandas2;  
+        }
+        .pandas1 {
+            width: 37px;
+            height: 49px;
+            position-anchor: --pandas2;
+            top: calc(anchor(top) - 8px);
+            left: calc(anchor(left) - 37px);
         }
     }
     .plus, .minus {
