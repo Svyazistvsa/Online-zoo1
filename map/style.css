@@ -145,9 +145,13 @@ main {
                 position: absolute;
                 color: #4F5352;
                 left: 25px;
-                top: 19px;
+                top: 14px;
                 font-family: Verdana, Geneva, sans-serif;
                 font-weight: 400;
+        }
+        .two > p{
+            top: 19px;
+            left: 22px;
         }
 .us {
     top: 337.86px;
@@ -197,7 +201,21 @@ main {
             left: calc(anchor(left) - 44px);
             top: calc(anchor(top) + 5px);
         }
-
+        .one:hover + .tooltip_window{
+            display: block;
+            position-anchor: --eagles; 
+            left: calc(anchor(left) - 44px);
+            top: calc(anchor(top) - 125px);
+        }
+        .tooltip_window{
+            display: none;
+            position: absolute;    
+            width: 158px;
+            height: 117px;
+            background-color: white;
+            border: 1px solid #000;
+            border-radius: 5px;
+        }
         .two {
             top: 378.85px;
             left: 251.52px;
@@ -210,6 +228,21 @@ main {
             top: calc(anchor(bottom) + 5px);
             left: calc(anchor(left) - 7px);
         }
+        .two:hover + .tooltip_window{
+            display: block;
+            position-anchor: --alligators; 
+            left: calc(anchor(left) - 24px);
+            top: calc(anchor(top) + 57px);
+        }
+        /*.tooltip_window{
+            display: none;
+            position-anchor: --alligators;
+            width: 158px;
+            height: 117px;
+            background-color: white;
+            border: 1px solid #000;
+        }*/
+
         .three {
             top: 462.71px;
             left: 541.46px;
@@ -222,6 +255,20 @@ main {
             top: calc(anchor(bottom) + 5px);
             left: calc(anchor(left) + 1px);
         }
+        .three:hover + .tooltip_window{
+            display: block;
+            position-anchor: --gorillas; 
+            left: calc(anchor(left) - 24px);
+            top: calc(anchor(top) - 123px);
+        }
+        /*.tooltip_window{
+            display: none;
+            position-anchor: --gorillas;
+            width: 158px;
+            height: 117px;
+            background-color: white;
+            border: 1px solid #000;
+        }*/
         .four {
             top: 380.71px;
             left: 848.46px;
@@ -234,6 +281,20 @@ main {
             top: calc(anchor(top) + 12px);
             left: calc(anchor(left) - 39px);
         }
+        .four:hover + .tooltip_window{
+            display: block;
+            position-anchor: --pandas1; 
+            left: calc(anchor(left) - 24px);
+            top: calc(anchor(top) + 57px);
+        }
+        /*.tooltip_window{
+            display: none;
+            position-anchor: --pandas1;
+            width: 158px;
+            height: 117px;
+            background-color: white;
+            border: 1px solid #000;
+        }*/
         .five {
             top: 333.84px;
             left: 853.79px;
@@ -246,6 +307,20 @@ main {
             top: calc(anchor(top) - 8px);
             left: calc(anchor(left) - 37px);
         }
+        .five:hover + .tooltip_window{
+            display: block;
+            position-anchor: --pandas2; 
+            left: calc(anchor(left) - 24px);
+            top: calc(anchor(top) - 137px);
+        }
+        /*.tooltip_window{
+            display: none;
+            position-anchor: --pandas2;
+            width: 158px;
+            height: 117px;
+            background-color: white;
+            border: 1px solid #000;
+        }*/
     }
     .plus, .minus {
         width: 54px;
